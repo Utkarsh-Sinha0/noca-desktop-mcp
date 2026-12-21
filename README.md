@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Version 1.0.0</strong> · <strong>Source-Available (Free ≤$10M · Commercial &gt;$10M)</strong> · <strong>Built for NVIDIA NOCA</strong> · <strong>Python 3.11+ (0 Core Deps)</strong> · <strong>Windows · macOS · Linux</strong> · <strong>51 / 51 Tests Passing</strong>
+  <strong>Version 1.0.0</strong> · <a href="https://pypi.org/project/noca-desktop-mcp/"><strong>PyPI</strong></a> · <a href="https://registry.modelcontextprotocol.io"><strong>Official MCP Registry</strong></a> · <strong>Source-Available (Free ≤$10M · Commercial &gt;$10M)</strong> · <strong>Built for NVIDIA NOCA</strong> · <strong>Python 3.11+ (0 Core Deps)</strong> · <strong>Windows · macOS · Linux</strong> · <strong>51 / 51 Tests Passing</strong>
 </p>
 
 <!-- mcp-name: io.github.Utkarsh-Sinha0/noca-desktop-mcp -->
@@ -113,8 +113,8 @@ Read the full technical deep-dive in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.
 ### Install, Configure & Verify
 
 ```bash
-# 1. One-line install directly from GitHub (includes Pillow for SoM overlays & password blur)
-pip install "noca-desktop-mcp[vision] @ git+https://github.com/Utkarsh-Sinha0/noca-desktop-mcp"
+# 1. Install from PyPI (includes Pillow for SoM overlays & password blur)
+pip install "noca-desktop-mcp[vision]"
 
 # 2. Auto-discover NOCA credentials, write config, and attach to installed AI harnesses
 noca-desktop-mcp setup --profile deepseek-vision --harness auto
