@@ -6,6 +6,8 @@
   <strong>Version 1.0.0</strong> · <strong>Source-Available (Free ≤$10M · Commercial &gt;$10M)</strong> · <strong>Built for NVIDIA NOCA</strong> · <strong>Python 3.11+ (0 Core Deps)</strong> · <strong>Windows · macOS · Linux</strong> · <strong>51 / 51 Tests Passing</strong>
 </p>
 
+<!-- mcp-name: io.github.Utkarsh-Sinha0/noca-desktop-mcp -->
+
 ## What Is `noca-desktop-mcp`? (In 30 Seconds)
 
 If you have ever tried letting an AI agent control your computer, you have probably hit at least one of these four walls:
