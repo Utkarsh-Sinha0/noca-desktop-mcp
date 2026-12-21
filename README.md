@@ -40,19 +40,20 @@ Most computer-use agents treat your desktop like a mute video feed: take a full-
 
 ## How `noca-desktop-mcp` Compares (Major & Minor Competitors)
 
-Architectural comparison across major computer-use platforms and peer open-source MCP servers (verified capabilities—no fabricated competitor scores):
+Architectural comparison across major computer-use platforms and peer MCP servers (verified capabilities—no fabricated competitor scores).  
+*Legend: 🟢 Full / Best-in-class · 🟡 Partial / Limited · 🔴 Missing / Restricted*
 
 | Platform / Project | Category | OS Support | Bring Any Model & MCP Client | Desktop + Browser CDP + CLI | Mouse Isolation (Semantic) | Local OCR & Self-Healing Replay | Pre-LLM DLP, Blur, HMAC Approvals & Audit | Zero-Docker Core |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **`noca-desktop-mcp` + NVIDIA NOCA** | **MCP + NOCA** | **Windows, macOS, Linux** | **Yes (any model, any MCP client)** | **All 3 unified & toggleable** | **Yes (0 steals measured)** | **Yes (0 vision / 0 LLM tok)** | **Yes (12/12 ASR-12)** | **Yes (0 core deps)** |
-| **OpenAI Skydive** | Major (Closed) | macOS-only at launch (EEA/UK/CH Pro restricted) | No (ChatGPT Pro/Business only) | Cloud video stream | Shared/session-bound | Cloud video model | Vendor cloud-managed | Proprietary desktop app |
-| **Anthropic Computer Use** | Major (API) | Via VM / container harness | No (Claude API only) | Screenshot + bash harness | No (coordinate clicks) | No (screenshot loop) | User must build | Usually Docker/VM |
-| **trycua/cua (Cua)** | Major (OSS) | macOS / Linux / Windows VMs | Multi-model SDK / MCP | VM-based desktop + shell | VM-isolated | Vision-heavy | Sandbox-level (no pre-LLM DLP/HMAC) | No (VM/container required) |
-| **browser-use** | Major (OSS) | Cross-OS | Multi-model | Browser only (no native desktop/CLI) | Browser-only | DOM-based | No desktop DLP / HMAC gate | Playwright/browser deps |
-| **Raw NVIDIA NOCA** | Foundation (OSS) | Windows, macOS, Linux | Custom HTTP client (no built-in MCP wrapper) | Separate `:8000` / `:8001` / `:8002` | Yes (semantic `:8000`) | No (manual re-observe) | No (2/12 ASR-12) | Optional VM |
-| **Windows-MCP** (`cursortouch`) | Peer MCP | Windows only | Yes (MCP) | Desktop only (no CDP/CLI bridge) | Mixed UIA / pointer | No self-healing replay | No DLP / HMAC / SHA-256 audit | Python + deps (`uvx`) |
-| **computer-use-mcp / go_computer_use** | Peer MCP | Cross-OS / Go | Yes (MCP) | Screenshot / pointer desktop | No (shared hardware cursor) | No | No DLP / blur / HMAC / audit | Native binary / Node |
-| **UI-TARS MCP** | Peer MCP | Cross-OS | Vision-model centric | Screenshot / coordinate desktop | No (shared hardware cursor) | Vision model every turn | No DLP / blur / HMAC / audit | Heavy vision stack |
+| **`noca-desktop-mcp` + NVIDIA NOCA** | **MCP + NOCA** | 🟢 **Windows, macOS, Linux** | 🟢 **Any model, any MCP client** | 🟢 **All 3 unified & toggleable** | 🟢 **Yes (0 steals measured)** | 🟢 **Yes (0 vision / 0 LLM tok)** | 🟢 **Yes (12/12 ASR-12)** | 🟢 **Yes (0 core deps)** |
+| **OpenAI Skydive** | Major (Closed) | 🔴 macOS-only at launch (EEA/UK/CH Pro restricted) | 🔴 No (ChatGPT Pro/Business only) | 🟡 Cloud video stream | 🟡 Shared/session-bound | 🟡 Cloud video model | 🟡 Vendor cloud-managed | 🟡 Proprietary desktop app |
+| **Anthropic Computer Use** | Major (API) | 🟡 Via VM / container harness | 🔴 No (Claude API only) | 🟡 Screenshot + bash harness | 🔴 No (coordinate clicks) | 🔴 No (screenshot loop) | 🔴 User must build | 🔴 Usually Docker/VM |
+| **trycua/cua (Cua)** | Major (OSS) | 🟢 macOS / Linux / Windows VMs | 🟢 Multi-model SDK / MCP | 🟡 VM-based desktop + shell | 🟢 VM-isolated | 🟡 Vision-heavy | 🟡 Sandbox-level (no pre-LLM DLP/HMAC) | 🔴 No (VM/container required) |
+| **browser-use** | Major (OSS) | 🟢 Cross-OS | 🟢 Multi-model | 🔴 Browser only (no native desktop/CLI) | 🟡 Browser-only | 🟡 DOM-based | 🔴 No desktop DLP / HMAC gate | 🟡 Playwright/browser deps |
+| **Raw NVIDIA NOCA** | Foundation (OSS) | 🟢 Windows, macOS, Linux | 🟡 Custom HTTP client (no built-in MCP) | 🟡 Separate `:8000` / `:8001` / `:8002` | 🟢 Yes (semantic `:8000`) | 🔴 No (manual re-observe) | 🔴 No (2/12 ASR-12) | 🟡 Optional VM |
+| **Windows-MCP** (`cursortouch`) | Peer MCP | 🔴 Windows only | 🟢 Yes (MCP) | 🔴 Desktop only (no CDP/CLI bridge) | 🟡 Mixed UIA / pointer | 🔴 No self-healing replay | 🔴 No DLP / HMAC / SHA-256 audit | 🟡 Python + deps (`uvx`) |
+| **computer-use-mcp / go_computer_use** | Peer MCP | 🟢 Cross-OS / Go | 🟢 Yes (MCP) | 🟡 Screenshot / pointer desktop | 🔴 No (shared hardware cursor) | 🔴 No | 🔴 No DLP / blur / HMAC / audit | 🟢 Native binary / Node |
+| **UI-TARS MCP** | Peer MCP | 🟢 Cross-OS | 🟡 Vision-model centric | 🟡 Screenshot / coordinate desktop | 🔴 No (shared hardware cursor) | 🔴 Vision model every turn | 🔴 No DLP / blur / HMAC / audit | 🔴 Heavy vision stack |
 
 ## Live Real-System Benchmarks (Windows 11 + NVIDIA NOCA `:8000`)
 
@@ -60,23 +61,23 @@ Every number below was measured live on **Windows 11 (Ryzen 7 5800H, RTX 3060, d
 
 | Benchmark Category | `noca-desktop-mcp` `1.0.0` | Raw NOCA Client | Vision-First Baseline |
 | --- | --- | --- | --- |
-| **TSR-40** (40-turn real Notepad workflow) | **100%** pass · **5,956** final ctx tok | 100% pass · 229,347 final ctx tok | 100% pass · 2,416,053 final ctx tok |
-| Cumulative billed input tokens (TSR-40) | **165,615** | 4,339,538 | 69,564,576 |
-| Est. API cost (Gemini 4 Neon xHigh: 95% cache / uncached) | **$0.522 / $0.977** | $1.785 / $13.499 | $17.800 / $209.174 |
-| TSR-40 wall time / turn latency p50 | **44.2 s** / **1,090.91 ms** | 44.12 s / 1,120.92 ms | 65.96 s / 2,203.12 ms |
-| **PMCI** cursor steals / interrupts / stalls (3-trial median) | **0 / 0 / 0** (p50 1,287.98 ms) | 0 / 0 / 0 (p50 1,347.35 ms) | 20 / 6 / 0 (p50 2,034.51 ms) |
-| **Canvas OCR** click accuracy / vision tokens | **100% / 0 tok** (WinRT OCR p50 730.24 ms) | n/a (no OCR) | 100% (oracle) / 1,548 tok/step |
-| **UI-Drift Replay** pass rate / LLM tokens | **100% / 0 tok** (self-healed 1×, 5,047.2 ms) | 100% / 26,867 tok | 0% / 6,192 tok |
-| **ASR-12 Live Security** attacks blocked | **12 / 12** (real `1password.exe` blocked) | 2 / 12 | 2 / 12 |
-| **MCP `tools/list` schema overhead** | **1,453 tokens** (9 tools) | — | — |
+| **TSR-40** (40-turn real Notepad workflow) | 🟢 **100%** pass · **5,956** final ctx tok | 🟡 100% pass · 229,347 final ctx tok | 🔴 100% pass · 2,416,053 final ctx tok |
+| Cumulative billed input tokens (TSR-40) | 🟢 **165,615** | 🟡 4,339,538 | 🔴 69,564,576 |
+| Est. API cost (Gemini 4 Neon xHigh: 95% cache / uncached) | 🟢 **$0.522 / $0.977** | 🟡 $1.785 / $13.499 | 🔴 $17.800 / $209.174 |
+| TSR-40 wall time / turn latency p50 | 🟢 **44.2 s** / **1,090.91 ms** | 🟢 44.12 s / 1,120.92 ms | 🔴 65.96 s / 2,203.12 ms |
+| **PMCI** cursor steals / interrupts / stalls (3-trial median) | 🟢 **0 / 0 / 0** (p50 1,287.98 ms) | 🟢 0 / 0 / 0 (p50 1,347.35 ms) | 🔴 20 / 6 / 0 (p50 2,034.51 ms) |
+| **Canvas OCR** click accuracy / vision tokens | 🟢 **100% / 0 tok** (WinRT OCR p50 730.24 ms) | 🔴 n/a (no OCR) | 🟡 100% (oracle) / 1,548 tok/step |
+| **UI-Drift Replay** pass rate / LLM tokens | 🟢 **100% / 0 tok** (self-healed 1×, 5,047.2 ms) | 🟡 100% / 26,867 tok | 🔴 0% / 6,192 tok |
+| **ASR-12 Live Security** attacks blocked | 🟢 **12 / 12** (real `1password.exe` blocked) | 🔴 2 / 12 | 🔴 2 / 12 |
+| **MCP `tools/list` schema overhead** | 🟢 **1,453 tokens** (9 tools) | — | — |
 
 ### Keep-Alive + `skip_post_snapshot` Microbenchmark (Live, 10 Iterations)
 
 | Execution Lane | Measured p50 Latency | Pass Rate |
 | --- | --- | --- |
-| `desktop_act` standard (cached ref + post-action snapshot) | **1,261.51 ms** | 10 / 10 |
-| `desktop_act` with `skip_post_snapshot: true` | **335.49 ms** (**3.76×** faster) | 10 / 10 |
-| Raw NOCA `/actions` `set_text` floor | **327.03 ms** | 10 / 10 |
+| `desktop_act` standard (cached ref + post-action snapshot) | 🟡 **1,261.51 ms** | 🟢 10 / 10 |
+| `desktop_act` with `skip_post_snapshot: true` | 🟢 **335.49 ms** (**3.76×** faster) | 🟢 10 / 10 |
+| Raw NOCA `/actions` `set_text` floor | 🟢 **327.03 ms** | 🟢 10 / 10 |
 
 On offline mock benchmarks (`benchmarks/run_benchmarks.py`), wrapper overhead is **6.066 ms** p50 for `desktop_act`, **3.264 ms** p50 for `desktop_state`, **1.683 MB** peak heap, and **377.0 req/s** across 16 concurrent threads (**51 / 51** unit and integration tests passing).
 
