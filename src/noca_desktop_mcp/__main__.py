@@ -87,6 +87,12 @@ def _approve_challenge(challenge_id: str, state_dir: str | None = None) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
+    if argv is None:
+        argv = sys.argv[1:]
+    if not argv:
+        # Bare invocation (`noca-desktop-mcp` / `uvx noca-desktop-mcp`) starts the stdio MCP
+        # server, as expected by MCP registry and directory-generated client configs.
+        argv = ["serve"]
     parser = argparse.ArgumentParser(
         prog="noca-desktop-mcp",
         description="Lightweight, parallel-safe, secure MCP server for NVIDIA NOCA.",
@@ -253,7 +259,9 @@ def main(argv: list[str] | None = None) -> int:
                 )
                 for h in found
             ]
-            print(json.dumps({"ok": True, "auto": True, "attached": attached}, indent=2))
+            print(
+                json.dumps({"ok": True, "auto": True, "attached": attached}, indent=2)
+            )
             return 0
         if not args.harness:
             parser.error("attach requires --harness or --auto")

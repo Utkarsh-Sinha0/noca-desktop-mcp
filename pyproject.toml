@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "noca-desktop-mcp"
-version = "1.0.0"
+version = "1.0.1"
 description = "Source-available, local-first, cross-OS MCP server for NVIDIA Open Computer Agent (NOCA) unifying Desktop, Browser CDP, and Terminal control with DLP, approvals, and audit logging"
 readme = "README.md"
 license = { file = "LICENSE" }
