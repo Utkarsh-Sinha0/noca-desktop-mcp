@@ -1,0 +1,53 @@
+NOCA Desktop MCP Source-Available & Commercial Dual License (v1.0)
+Copyright (c) 2026 Utkarsh Sinha (@Utkarsh-Sinha0)
+
+This software and its associated documentation files ("Software") are licensed
+under a Source-Available Dual License by Utkarsh Sinha ("Licensor").
+
+1. FREE USE (INDIVIDUALS, EDUCATION, AND ENTITIES <= $10,000,000 USD)
+   Permission is hereby granted, free of charge, to use, copy, modify, and
+   redistribute the Software for:
+   (a) Personal, individual, student, academic, or non-profit research use; and
+   (b) Any startup, company, or business entity whose overall organization—
+       including its parent company, subsidiaries, and commonly controlled
+       affiliates—generates $10,000,000 USD or less in annual gross revenue
+       and overall corporate business gains.
+
+2. MANDATORY ATTRIBUTION (ALL CORPORATIONS, COMPANIES, AND STARTUPS)
+   Every corporation, company, startup, agency, or commercial entity of ANY
+   size (whether below or above the $10,000,000 USD threshold) that uses,
+   integrates, deploys, hosts, or redistributes the Software or any derivative
+   work MUST:
+   (a) Retain this LICENSE file and the accompanying NOTICE file in all copies
+       or substantial portions of the Software; and
+   (b) Provide clear, visible attribution crediting "Utkarsh Sinha
+       (@Utkarsh-Sinha0)" as the author of noca-desktop-mcp in its product
+       documentation, credits/about section, or public acknowledgments.
+
+3. COMMERCIAL LICENSE REQUIRED (CORPORATIONS & BUSINESSES > $10,000,000 USD)
+   Any corporation, company, business, or affiliated corporate group whose
+   overall organization exceeds $10,000,000 USD in annual gross revenue or
+   overall corporate business gains MUST obtain a separate written Commercial
+   License from the Licensor BEFORE using, deploying, integrating, or
+   benefiting from the Software in any commercial, production, internal
+   business, or revenue-generating workflow.
+
+   For commercial licensing inquiries, contact:
+   Utkarsh Sinha
+   GitHub: https://github.com/Utkarsh-Sinha0
+   Email: Utkarshrbofficial@gmail.com
+
+4. THIRD-PARTY SOFTWARE
+   This repository is an independent MCP server built to interoperate with
+   NVIDIA Open Computer Agent (NOCA). NVIDIA NOCA and any third-party
+   dependencies remain subject to their own respective licenses (including
+   Apache-2.0 for NVIDIA/NOCA).
+
+5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE LICENSOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+   FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.

@@ -1,0 +1,94 @@
+# noca-desktop-mcp configuration (hot-reloaded live on save)
+# Precedence: Runtime MCP tool > CLI flags > ./noca-mcp.toml > OS config dir > defaults
+# Launch the visual customizer anytime with: noca-desktop-mcp studio
+
+[capabilities]
+desktop_enabled = true             # Toggle NOCA Computer Controller (:8000) desktop UIA/SoM tools
+browser_enabled = true             # Toggle NOCA Browser Controller (:8001 CDP) browser_bridge tool
+terminal_enabled = true            # Toggle NOCA Terminal Controller (:8002) terminal_exec tool
+
+[parallelism]
+mode = "parallel_stealth"          # "parallel_stealth" | "monitor_partition" | "virtual_session" | "yield_to_human" | "exclusive"
+stop_policy = "explicit_only"      # "explicit_only" | "yield_on_collision" | "yield_on_any_input"
+human_monitors = [0]
+agent_monitors = [1]
+prefer_focusless_semantic = true
+micro_idle_gap_ms = 150
+restore_cursor_and_focus = true
+ghost_cursor_hud = true
+pip_preview_window = false
+
+[perception]
+semantic_tree_enabled = true
+delta_diff_enabled = true
+tree_max_depth = 12
+tree_max_nodes = 400
+ocr_fallback_enabled = true
+ocr_engine = "os_native"           # "os_native" | "tesseract" | "off"
+vision_enabled = true              # Set false for text-only models (e.g. DeepSeek V4 Pro)
+som_overlay_enabled = true         # Set-of-Mark numbered bounding boxes on screenshots
+som_box_font_px = 14
+screenshot_max_edge_px = 1280
+screenshot_format = "jpeg"         # "jpeg" | "png" | "webp"
+screenshot_quality = 80
+
+[execution]
+micro_macros_enabled = true
+max_macro_steps = 10
+state_ttl_ms = 120000
+auto_refresh_on_ttl_expiry = true
+wait_for_stable_ms = 250
+action_delay_ms = 0
+rate_limit_actions_per_min = 120
+circuit_breaker_enabled = true
+circuit_breaker_max_noops = 3
+clipboard_preserve = true
+release_modifiers_on_error = true
+unicode_safe_input = true
+
+[security]
+preset = "assist"                  # "observe" | "assist" | "full" | "custom"
+dlp_secret_redaction = true
+screenshot_password_blur = true
+prompt_injection_fencing = true
+risk_confirmation_enabled = true
+kill_switch_hotkey = "Ctrl+Alt+Shift+Esc"
+protect_host_harness = true
+denylist_processes = [
+  "1password.exe",
+  "1password",
+  "bitwarden.exe",
+  "bitwarden",
+  "keepassxc.exe",
+  "keepassxc",
+  "credentialuibroker.exe"
+]
+high_risk_keywords = [
+  "delete",
+  "remove",
+  "drop",
+  "format",
+  "overwrite",
+  "purchase",
+  "pay now",
+  "place order",
+  "send",
+  "publish",
+  "transfer"
+]
+window_lease_ttl_sec = 300
+audit_log_enabled = true
+audit_ring_size = 200
+
+[backends]
+primary = "noca_standalone"        # "noca_standalone" | "noca_lite" | "mock"
+noca_url = "https://127.0.0.1:8000"
+noca_token_env = "NOCA_SERVICE_TOKEN"
+noca_ca_cert = ""                  # Path to NOCA CA PEM (empty = system/insecure loopback if allow_self_signed=true)
+allow_self_signed_loopback = false
+noca_controller_version = "v0.0.1"
+transport = "stdio"                # "stdio" | "streamable_http"
+http_host = "127.0.0.1"
+http_port = 8765
+http_bearer_token_env = "NOCA_MCP_HTTP_TOKEN"
+request_timeout_sec = 20

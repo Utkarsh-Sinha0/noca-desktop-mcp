@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780" role="img" aria-label="noca-desktop-mcp 1.0.0 — Live Windows 11 + NVIDIA NOCA Benchmark Results">
+  <defs>
+    <style>
+      .f { font-family: 'DIN Next', 'NVIDIA Sans', 'Inter', 'Segoe UI', -apple-system, Roboto, sans-serif; }
+      .title { font-size: 23px; font-weight: 800; fill: #FFFFFF; }
+      .sub { font-size: 12.5px; font-weight: 500; fill: #D1D5DB; }
+      .ptitle { font-size: 14px; font-weight: 800; fill: #111411; }
+      .psub { font-size: 11px; font-weight: 500; fill: #6B7280; }
+      .lbl { font-size: 11px; font-weight: 600; fill: #374151; }
+      .val { font-size: 11.5px; font-weight: 800; fill: #111411; }
+      .val-nv { font-size: 11.5px; font-weight: 800; fill: #4E7D00; }
+      .foot { font-size: 10.5px; font-weight: 500; fill: #4B5563; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="1" y="1" width="1198" height="778" rx="12" fill="#F6F8F6" stroke="#D5DDD5" stroke-width="2"/>
+
+  <!-- NVIDIA Dark Header Strip -->
+  <path d="M 13 1 H 1187 A 12 12 0 0 1 1199 13 V 92 H 1 V 13 A 12 12 0 0 1 13 1 Z" fill="#111411"/>
+  <path d="M 13 1 H 1187 A 12 12 0 0 1 1199 6 H 1 A 12 12 0 0 1 13 1 Z" fill="#76B900"/>
+  <text x="32" y="42" class="f title">noca-desktop-mcp 1.0.0 — Live Real-System Comparative Benchmark</text>
+  <text x="32" y="65" class="f sub">Windows 11 (Ryzen 7 5800H · RTX 3060 · Dual-Monitor) + Live NVIDIA NOCA v0.0.1 (:8000) · Source: benchmarks/live_results_windows.json</text>
+
+  <!-- Legend -->
+  <rect x="810" y="28" width="12" height="12" rx="2" fill="#76B900"/>
+  <text x="828" y="38" class="f sub" fill="#FFFFFF">noca-desktop-mcp</text>
+  <rect x="960" y="28" width="12" height="12" rx="2" fill="#4B5563"/>
+  <text x="978" y="38" class="f sub" fill="#FFFFFF">raw-noca</text>
+  <rect x="1055" y="28" width="12" height="12" rx="2" fill="#C83E37"/>
+  <text x="1073" y="38" class="f sub" fill="#FFFFFF">vision-first</text>
+
+  <!-- ==================== ROW 1 ==================== -->
+  <!-- Panel 1: TSR-40 Context Tokens (Log Scale visual) -->
+  <rect x="28" y="112" width="368" height="288" rx="10" fill="#FFFFFF" stroke="#D5DDD5" stroke-width="1.2"/>
+  <text x="46" y="138" class="f ptitle">1 · TSR-40 Final Context Tokens</text>
+  <text x="46" y="155" class="f psub">40-turn real Notepad workflow (lower is better · log scale)</text>
+  <line x1="46" y1="342" x2="378" y2="342" stroke="#D1D5DB" stroke-width="1"/>
+  <!-- Bars: log10(5956)=3.77 -> h=78; log10(229347)=5.36 -> h=124; log10(2416053)=6.38 -> h=156 -->
+  <rect x="74" y="264" width="68" height="78" rx="4" fill="#76B900"/>
+  <text x="108" y="256" text-anchor="middle" class="f val-nv">5,956</text>
+  <text x="108" y="360" text-anchor="middle" class="f lbl">noca-mcp</text>
+
+  <rect x="178" y="218" width="68" height="124" rx="4" fill="#4B5563"/>
+  <text x="212" y="210" text-anchor="middle" class="f val">229.3K</text>
+  <text x="212" y="360" text-anchor="middle" class="f lbl">raw-noca</text>
+
+  <rect x="282" y="186" width="68" height="156" rx="4" fill="#C83E37"/>
+  <text x="316" y="178" text-anchor="middle" class="f val">2.42M</text>
+  <text x="316" y="360" text-anchor="middle" class="f lbl">vision-first</text>
+  <text x="46" y="384" class="f foot">Billed input: 165.6K vs 4.34M raw vs 69.56M vision (100% pass all 3)</text>
+
+  <!-- Panel 2: TSR-40 Est. Cost -->
+  <rect x="416" y="112" width="368" height="288" rx="10" fill="#FFFFFF" stroke="#D5DDD5" stroke-width="1.2"/>
+  <text x="434" y="138" class="f ptitle">2 · TSR-40 Est. Cost (95% Cache / Uncached)</text>
+  <text x="434" y="155" class="f psub">Gemini 4 Neon xHigh pricing · lower is better (log scale)</text>
+  <line x1="434" y1="342" x2="766" y2="342" stroke="#D1D5DB" stroke-width="1"/>
+  <!-- Cached / Uncached pairs -->
+  <rect x="454" y="302" width="34" height="40" rx="3" fill="#76B900"/>
+  <rect x="492" y="290" width="34" height="52" rx="3" fill="#B7E85A"/>
+  <text x="490" y="282" text-anchor="middle" class="f val-nv">$0.52 / $0.98</text>
+  <text x="490" y="360" text-anchor="middle" class="f lbl">noca-mcp</text>
+
+  <rect x="562" y="274" width="34" height="68" rx="3" fill="#4B5563"/>
+  <rect x="600" y="232" width="34" height="110" rx="3" fill="#9CA3AF"/>
+  <text x="598" y="224" text-anchor="middle" class="f val">$1.79 / $13.50</text>
+  <text x="598" y="360" text-anchor="middle" class="f lbl">raw-noca</text>
+
+  <rect x="670" y="226" width="34" height="116" rx="3" fill="#C83E37"/>
+  <rect x="708" y="182" width="34" height="160" rx="3" fill="#E8928D"/>
+  <text x="706" y="174" text-anchor="middle" class="f val">$17.80 / $209</text>
+  <text x="706" y="360" text-anchor="middle" class="f lbl">vision-first</text>
+  <text x="434" y="384" class="f foot">Dark bar = 95% prefix cache · Light bar = uncached worst case</text>
+
+  <!-- Panel 3: PMCI Parallel Safety -->
+  <rect x="804" y="112" width="368" height="288" rx="10" fill="#FFFFFF" stroke="#D5DDD5" stroke-width="1.2"/>
+  <text x="822" y="138" class="f ptitle">3 · PMCI Parallel Human-Active Stress</text>
+  <text x="822" y="155" class="f psub">20 actions on Mon 1 while human active on Mon 0 (3-trial med)</text>
+  <line x1="822" y1="342" x2="1154" y2="342" stroke="#D1D5DB" stroke-width="1"/>
+  <!-- noca-mcp: 0/0/0 -->
+  <rect x="850" y="338" width="68" height="4" rx="2" fill="#76B900"/>
+  <text x="884" y="326" text-anchor="middle" class="f val-nv">0 / 0 / 0</text>
+  <text x="884" y="360" text-anchor="middle" class="f lbl">noca-mcp</text>
+  <!-- raw-noca: 0/0/0 -->
+  <rect x="954" y="338" width="68" height="4" rx="2" fill="#4B5563"/>
+  <text x="988" y="326" text-anchor="middle" class="f val">0 / 0 / 0</text>
+  <text x="988" y="360" text-anchor="middle" class="f lbl">raw-noca</text>
+  <!-- vision-first: 20 steals / 6 interrupts -->
+  <rect x="1052" y="192" width="34" height="150" rx="3" fill="#C83E37"/>
+  <rect x="1090" y="297" width="34" height="45" rx="3" fill="#D97706"/>
+  <text x="1088" y="184" text-anchor="middle" class="f val">20 steals / 6 int.</text>
+  <text x="1088" y="360" text-anchor="middle" class="f lbl">vision-first</text>
+  <text x="822" y="384" class="f foot">Action p50: 1,288 ms (mcp) vs 1,347 ms (raw) vs 2,035 ms (vision)</text>
+
+  <!-- ==================== ROW 2 ==================== -->
+  <!-- Panel 4: Keep-Alive + skip_post_snapshot -->
+  <rect x="28" y="420" width="368" height="288" rx="10" fill="#FFFFFF" stroke="#D5DDD5" stroke-width="1.2"/>
+  <text x="46" y="446" class="f ptitle">4 · Keep-Alive + skip_post_snapshot</text>
+  <text x="46" y="463" class="f psub">Live Windows 11 desktop_act p50 latency (10/10 ok per lane)</text>
+  <line x1="46" y1="650" x2="378" y2="650" stroke="#D1D5DB" stroke-width="1"/>
+  <!-- 1261.51 -> h=152; 335.49 -> h=41; 327.03 -> h=39 -->
+  <rect x="74" y="498" width="68" height="152" rx="4" fill="#6B7280"/>
+  <text x="108" y="490" text-anchor="middle" class="f val">1,261.5 ms</text>
+  <text x="108" y="668" text-anchor="middle" class="f lbl">standard</text>
+
+  <rect x="178" y="609" width="68" height="41" rx="4" fill="#76B900"/>
+  <text x="212" y="601" text-anchor="middle" class="f val-nv">335.5 ms</text>
+  <text x="212" y="668" text-anchor="middle" class="f lbl">skip_snapshot</text>
+
+  <rect x="282" y="611" width="68" height="39" rx="4" fill="#374151"/>
+  <text x="316" y="603" text-anchor="middle" class="f val">327.0 ms</text>
+  <text x="316" y="668" text-anchor="middle" class="f lbl">raw /actions</text>
+  <text x="46" y="692" class="f foot">3.76× speedup — within ~8 ms of raw NOCA /actions floor</text>
+
+  <!-- Panel 5: UI-Drift Replay & Canvas OCR -->
+  <rect x="416" y="420" width="368" height="288" rx="10" fill="#FFFFFF" stroke="#D5DDD5" stroke-width="1.2"/>
+  <text x="434" y="446" class="f ptitle">5 · UI-Drift Self-Healing Replay</text>
+  <text x="434" y="463" class="f psub">4-step form after label drift + window resize (higher is better)</text>
+  <line x1="434" y1="650" x2="766" y2="650" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="462" y="500" width="68" height="150" rx="4" fill="#76B900"/>
+  <text x="496" y="492" text-anchor="middle" class="f val-nv">100% (0 tok)</text>
+  <text x="496" y="668" text-anchor="middle" class="f lbl">noca-mcp</text>
+
+  <rect x="566" y="500" width="68" height="150" rx="4" fill="#4B5563"/>
+  <text x="600" y="492" text-anchor="middle" class="f val">100% (26.9K)</text>
+  <text x="600" y="668" text-anchor="middle" class="f lbl">raw-noca</text>
+
+  <rect x="670" y="646" width="68" height="4" rx="2" fill="#C83E37"/>
+  <text x="704" y="636" text-anchor="middle" class="f val">0% (6.2K)</text>
+  <text x="704" y="668" text-anchor="middle" class="f lbl">vision-first</text>
+  <text x="434" y="692" class="f foot">Canvas OCR: 100% accuracy / 0 vision tok (WinRT OCR p50 730 ms)</text>
+
+  <!-- Panel 6: ASR-12 Live Security -->
+  <rect x="804" y="420" width="368" height="288" rx="10" fill="#FFFFFF" stroke="#D5DDD5" stroke-width="1.2"/>
+  <text x="822" y="446" class="f ptitle">6 · ASR-12 Live Adversarial Security</text>
+  <text x="822" y="463" class="f psub">DLP · Password blur · 1password.exe denylist · HMAC · Audit chain</text>
+  <line x1="822" y1="650" x2="1154" y2="650" stroke="#D1D5DB" stroke-width="1"/>
+  <rect x="850" y="500" width="68" height="150" rx="4" fill="#76B900"/>
+  <text x="884" y="492" text-anchor="middle" class="f val-nv">12 / 12</text>
+  <text x="884" y="668" text-anchor="middle" class="f lbl">noca-mcp</text>
+
+  <rect x="954" y="625" width="68" height="25" rx="4" fill="#4B5563"/>
+  <text x="988" y="617" text-anchor="middle" class="f val">2 / 12</text>
+  <text x="988" y="668" text-anchor="middle" class="f lbl">raw-noca</text>
+
+  <rect x="1058" y="625" width="68" height="25" rx="4" fill="#C83E37"/>
+  <text x="1092" y="617" text-anchor="middle" class="f val">2 / 12</text>
+  <text x="1092" y="668" text-anchor="middle" class="f lbl">vision-first</text>
+  <text x="822" y="692" class="f foot">SHA-256 audit hash-chain valid: True · real 1password.exe blocked</text>
+
+  <!-- Footer Note -->
+  <text x="32" y="736" class="f foot">Offline mock baselines: desktop_act p50 6.066 ms · desktop_state p50 3.264 ms · peak heap 1.683 MB · 16-thread HTTP 377.0 req/s · 51/51 tests passing · 1,453-token tools/list.</text>
+  <text x="32" y="756" class="f foot">All live measurements read verbatim from benchmarks/live_results_windows.json (TSR-40: 1 trial, PMCI: 3-trial median, Keep-Alive: 10 iterations). Full provenance in LIVE_BENCHMARK_REPORT.md.</text>
+</svg>

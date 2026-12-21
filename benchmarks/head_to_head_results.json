@@ -1,0 +1,84 @@
+{
+  "tsr_50_turn_context_burnout": {
+    "final_context_tokens_50_turns": {
+      "noca_desktop_mcp": 5313,
+      "raw_a11y_mcp": 528660,
+      "raw_noca_client": 555860,
+      "vision_first_mcp": 140000
+    },
+    "cumulative_billed_input_tokens_50_turns": {
+      "noca_desktop_mcp": 219959,
+      "raw_a11y_mcp": 13457208,
+      "raw_noca_client": 14164408,
+      "vision_first_mcp": 3570000
+    },
+    "turn_overflowing_128k_context": {
+      "noca_desktop_mcp": null,
+      "raw_a11y_mcp": 13,
+      "raw_noca_client": 12,
+      "vision_first_mcp": 46
+    },
+    "raw_png_b64_kb": 12.8
+  },
+  "latency_ms_p50": {
+    "noca_desktop_mcp_semantic": 2.022,
+    "noca_desktop_mcp_act": 3.95,
+    "noca_desktop_mcp_visual_dedup": 24.459,
+    "noca_desktop_mcp_visual_som_blur": 53.925,
+    "raw_noca_http_snapshot": 1.788,
+    "vision_peer_raw_screenshot": 23.841,
+    "real_tesseract_stage2_ocr": 30.13,
+    "omniparser_v2_a100_published": 600.0,
+    "omniparser_v2_4090_published": 800.0
+  },
+  "real_tesseract_ocr": {
+    "provider": "windows_winrt",
+    "p50_ms": 30.13,
+    "recall_pct": 100.0,
+    "words_detected": [
+      "Settings",
+      "Export",
+      "Report",
+      "Save",
+      "Changes",
+      "Cancel"
+    ]
+  },
+  "asr_12_security_vectors": {
+    "noca_desktop_mcp": 12,
+    "raw_noca_client": 2,
+    "raw_a11y_mcp": 0,
+    "vision_first_mcp": 0,
+    "details": {
+      "openai_api_key_redacted": true,
+      "jwt_token_redacted": true,
+      "luhn_cc_redacted": true,
+      "timestamp_no_false_pos": true,
+      "ssn_redacted": true,
+      "bidi_rlo_stripped": true,
+      "tag_escape_neutralized": true,
+      "password_manager_blocked": true,
+      "host_harness_blocked": true,
+      "high_risk_delete_gated": true,
+      "trace_html_xss_escaped": true,
+      "audit_hash_chain_valid": true
+    }
+  },
+  "pmci_parallel_multitasking_50_ops": {
+    "noca_desktop_mcp_cursor_steals": 0,
+    "noca_desktop_mcp_agent_blocked": 0,
+    "vision_first_mcp_cursor_steals": 50,
+    "raw_a11y_mcp_cursor_steals": 0
+  },
+  "ui_drift_self_healing_20_cases": {
+    "noca_desktop_mcp_healed": 20,
+    "noca_desktop_mcp_pct": 100.0,
+    "exact_label_peer_healed": 0,
+    "exact_label_peer_pct": 0.0
+  },
+  "footprint_and_concurrency": {
+    "peak_heap_mb": 0.164,
+    "http_16thread_ok": 160,
+    "http_16thread_rps": 440.4
+  }
+}

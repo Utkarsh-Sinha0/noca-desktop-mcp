@@ -1,0 +1,29 @@
+{
+  "solvespace.exe": {
+    "hover_before_click": true,
+    "post_action_delay_ms": 50,
+    "prefer_visual_canvas": true
+  },
+  "solvespace": {
+    "hover_before_click": true,
+    "post_action_delay_ms": 50,
+    "prefer_visual_canvas": true
+  },
+  "bambu-studio": {
+    "clipboard_paste_fallback": true,
+    "post_action_delay_ms": 80
+  },
+  "figma.exe": {
+    "hover_before_click": true,
+    "drag_step_count": 20,
+    "drag_start_hold_ms": 60
+  },
+  "excel.exe": {
+    "wait_for_stable_ms": 300,
+    "prefer_focusless_semantic": true
+  },
+  "code.exe": {
+    "prefer_focusless_semantic": true,
+    "virtualized_lists": true
+  }
+}

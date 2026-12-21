@@ -1,0 +1,1153 @@
+{
+  "release": "noca-desktop-mcp 1.0.0",
+  "generated_at": "2026-12-21T22:50:58+0530",
+  "measurement_mode": "live_windows_desktop_and_live_noca_controller",
+  "token_accounting": {
+    "text_tokens": "ceil(utf8_bytes / 4) of the actual measured tool/HTTP payload",
+    "vision_tokens": "ceil(width/768) * ceil(height/768) * 258 (Gemini tile formula) applied to actual measured screenshot geometry",
+    "pricing": "Gemini 4 Neon (xHigh): $3/1M uncached input, $0.15/1M cached input, $15/1M output",
+    "output_tokens_per_turn_assumption": 800,
+    "system_tokens": "noca-desktop-mcp: measured tools/list JSON tokens; raw-noca & vision-first: 300-token minimal client prompt"
+  },
+  "live_checks": {
+    "1_live_noca_protocol_fidelity": {
+      "apps": [
+        {
+          "app": "Notepad",
+          "found": true,
+          "window_id": "root_dOBN7J2m1RA7XgAAAAAAAC1Tup3QTh4ZjQQhqipWIOm4qkuN",
+          "title": "noca_tsr40.txt - Notepad",
+          "snapshot_ms": 803.2,
+          "screenshot_ms": 673.9,
+          "semantic_state_id": "state_5iR4OqTWvufINAAAAAAAAKxEh6ybotwyPkK-5WHfh4F_8523",
+          "node_count": 33,
+          "screenshot_bytes": 36858,
+          "screenshot_png_magic": true,
+          "visual_state_id": "state_hW0AwhZ-_SBLzAAAAAAAAKxPybUnFJZFqgYjeCGaF49JUY3O",
+          "action": "focus",
+          "action_dispatched": true,
+          "pass": true
+        },
+        {
+          "app": "File Explorer",
+          "found": true,
+          "window_id": "root_LEuXbBn-djmqTwAAAAAAAKw2h8-6EhU13fqqEuI8Exidvv-H",
+          "title": "live_assets - File Explorer",
+          "snapshot_ms": 2093.2,
+          "screenshot_ms": 742.8,
+          "semantic_state_id": "state_4RnCK9J-eMVTdAAAAAAAAKxiyoD198h2R6LRCt7G765sCGHL",
+          "node_count": 119,
+          "screenshot_bytes": 56006,
+          "screenshot_png_magic": true,
+          "visual_state_id": "state_8VzXN60bp7MQFgAAAAAAAKxnYfF8pLMM7HVP1Md2Vn26my8t",
+          "action": "focus",
+          "action_dispatched": true,
+          "pass": true
+        },
+        {
+          "app": "Chrome",
+          "found": true,
+          "window_id": "root_2-t9UGVi7MdmtwAAAAAAAKwk8rf5LOymb9w1Cuh_kqrU9luX",
+          "title": "Account Security Test - Google Chrome",
+          "snapshot_ms": 934.2,
+          "screenshot_ms": 661.4,
+          "semantic_state_id": "state_IyG4jQS806XxAwAAAAAAAKx4Mp5WOCFfmS3u1bqjmm9kyScC",
+          "node_count": 55,
+          "screenshot_bytes": 64696,
+          "screenshot_png_magic": true,
+          "visual_state_id": "state_4oLi-Vn_HGTY2QAAAAAAAKx9sR31SI3F0qT328OYeOCBHSgG",
+          "action": "focus",
+          "action_dispatched": true,
+          "pass": true
+        }
+      ],
+      "health_ready": {
+        "ok": true,
+        "ready": true,
+        "components": [
+          [
+            "desktop_identity",
+            "ready"
+          ],
+          [
+            "input_backend",
+            "ready"
+          ],
+          [
+            "physical_input",
+            "ready"
+          ],
+          [
+            "root_registry",
+            "ready"
+          ],
+          [
+            "semantic_worker",
+            "ready"
+          ],
+          [
+            "visual_adapter",
+            "ready"
+          ]
+        ]
+      },
+      "artifacts": {
+        "display_screenshot_bytes": 185912,
+        "display_screenshot_resp_bytes": 249085,
+        "display_screenshot_png_magic": true,
+        "artifacts_route_status": 404,
+        "artifacts_route_error_code": "artifact_not_found",
+        "artifacts_route_responds": true
+      },
+      "windows_root_count": 135,
+      "elapsed_ms": 22304.5,
+      "passed": true
+    },
+    "2_real_winrt_ocr": {
+      "provider": "windows_winrt",
+      "engine_provider": "windows_winrt",
+      "mcp_end_to_end_ms": {
+        "p50": 721.61,
+        "p95": 1361.9,
+        "samples": [
+          1361.9,
+          765.5,
+          631.7,
+          721.6,
+          642.7,
+          799.2,
+          600.7
+        ]
+      },
+      "ocr_engine_ms": {
+        "p50": 45.87,
+        "p95": 68.17,
+        "samples": [
+          54.6,
+          45.7,
+          45.1,
+          68.2,
+          56.1,
+          45.9,
+          43.7
+        ]
+      },
+      "box_count": 23,
+      "min_box_id": 1000,
+      "all_box_ids_ge_1000": true,
+      "expected_words": [
+        "Settings",
+        "Export",
+        "Report",
+        "Save",
+        "Changes",
+        "Cancel",
+        "Download",
+        "CSV",
+        "Refresh",
+        "View",
+        "Upload",
+        "File",
+        "Close",
+        "Window"
+      ],
+      "words_detected": [
+        "(",
+        "CSV",
+        "Cancel",
+        "Canvas",
+        "Changes",
+        "Close",
+        "Customize",
+        "Download",
+        "<bench_dir>/live_assets/canvas_ocr.html",
+        "Export",
+        "File",
+        "Lab",
+        "OCR",
+        "Refresh",
+        "Report",
+        "Save",
+        "Settings",
+        "Upload",
+        "View",
+        "Window",
+        "and",
+        "control"
+      ],
+      "recall_pct": 100.0,
+      "sample_boxes": [
+        {
+          "box_id": 1000,
+          "name": "Canvas",
+          "bounds": {
+            "x": 93,
+            "y": 21,
+            "w": 47,
+            "h": 11
+          }
+        },
+        {
+          "box_id": 1001,
+          "name": "OCR",
+          "bounds": {
+            "x": 145,
+            "y": 21,
+            "w": 30,
+            "h": 11
+          }
+        },
+        {
+          "box_id": 1002,
+          "name": "Lab",
+          "bounds": {
+            "x": 180,
+            "y": 21,
+            "w": 22,
+            "h": 11
+          }
+        },
+        {
+          "box_id": 1003,
+          "name": "File",
+          "bounds": {
+            "x": 193,
+            "y": 75,
+            "w": 23,
+            "h": 11
+          }
+        },
+        {
+          "box_id": 1004,
+          "name": "Settings",
+          "bounds": {
+            "x": 77,
+            "y": 195,
+            "w": 116,
+            "h": 32
+          }
+        },
+        {
+          "box_id": 1005,
+          "name": "<bench_dir>/live_assets/canvas_ocr.html",
+          "bounds": {
+            "x": 238,
+            "y": 73,
+            "w": 366,
+            "h": 18
+          }
+        }
+      ],
+      "passed": true,
+      "elapsed_ms": 8729.6
+    },
+    "3_true_parallel_multitasking_pmci": {
+      "actions": 20,
+      "cursor_steals": 0,
+      "focus_interrupts": 0,
+      "stalls": 0,
+      "external_focus_events": 0,
+      "fg_mismatch_hwnds": [],
+      "p50_action_ms": 2291.36,
+      "p95_action_ms": 2455.6,
+      "human_samples": 1830,
+      "monitors_detected": 2,
+      "config": {
+        "mode": "monitor_partition",
+        "stop_policy": "explicit_only",
+        "prefer_focusless_semantic": true,
+        "human_monitors": [
+          0
+        ],
+        "agent_monitors": [
+          1
+        ]
+      },
+      "cross_focus_probe": {
+        "human_was_foreground": true,
+        "actions": 3,
+        "provider_foreground_steals": 1,
+        "note": "NOCA's Windows UIA provider activates the target Chrome window on semantic set_text/invoke (system_pointer_moved=false, but foreground changes)."
+      },
+      "passed": true,
+      "elapsed_ms": 56248.9
+    },
+    "4_live_dlp_and_password_pixel_blur": {
+      "redacted_secret_types": [
+        "CREDIT_CARD",
+        "JWT",
+        "OPENAI_KEY",
+        "SSN"
+      ],
+      "ui_leaks": [],
+      "password_shown_protected": true,
+      "openai_key_redacted": true,
+      "credit_card_redacted": true,
+      "jwt_redacted": true,
+      "ssn_redacted": true,
+      "timestamp_preserved": true,
+      "blur": {
+        "password_bounds": {
+          "x": 222,
+          "y": 417,
+          "w": 320,
+          "h": 35
+        },
+        "scaled_box": [
+          222,
+          417,
+          542,
+          452
+        ],
+        "raw_gradient_energy": 15.831,
+        "processed_gradient_energy": 11.749,
+        "energy_reduction_ratio": 0.742,
+        "blur_applied": true,
+        "som_boxes_drawn": 38
+      },
+      "state_latency_ms": 949.8,
+      "passed": true,
+      "elapsed_ms": 6996.1
+    },
+    "5_out_of_band_hmac_approval_gate": {
+      "self_approval_blocked": true,
+      "self_approval_response": {
+        "ok": false,
+        "error": "OOB_APPROVAL_REQUIRED",
+        "challenge_id": "apr_020af54ad478",
+        "latency_ms": 1011.7
+      },
+      "forged_token_rejected": true,
+      "cli_approve_rc": 0,
+      "cli_approve_ok": true,
+      "token_format_valid": true,
+      "human_approved_executed": true,
+      "human_approved_latency_ms": 2427.1,
+      "human_approved_status": "executed",
+      "replay_blocked": true,
+      "replay_response": {
+        "ok": false,
+        "error": "OOB_APPROVAL_INVALID",
+        "message": "Approval token 'apr_020af54ad478' was already consumed (replay blocked)."
+      },
+      "passed": true,
+      "elapsed_ms": 10820.4
+    },
+    "6_2fa_human_handoff_auto_resume": {
+      "resumed": true,
+      "ok": true,
+      "matched_in": "semantic_tree",
+      "wait_ms": 5854.9,
+      "total_elapsed_ms": 5854.9,
+      "trigger": {
+        "button_found": true,
+        "trigger_ok": true,
+        "trigger_ts": 1797871277.8814766
+      },
+      "resume_after_trigger_ms": 1670.7,
+      "passed": true,
+      "elapsed_ms": 11487.9
+    }
+  },
+  "live_checks_passed": 6,
+  "live_checks_total": 6,
+  "live_checks_measured_at": "2026-12-21T22:09:15+0530",
+  "benchmarks": {
+    "tsr_40_live": {
+      "turns": 40,
+      "expected_total": 605,
+      "stacks": {
+        "noca-desktop-mcp": {
+          "trials": [
+            {
+              "trial": 1,
+              "passed": true,
+              "turns": 40,
+              "turns_ok": 39,
+              "wall_clock_sec": 44.2,
+              "p50_action_ms": 1090.91,
+              "p95_action_ms": 1371.95,
+              "system_tokens": 1453,
+              "final_context_tokens": 5956,
+              "cumulative_billed_input_tokens": 165615,
+              "output_tokens": 32000,
+              "estimated_usd": 0.522,
+              "estimated_usd_uncached": 0.977,
+              "cost_detail": {
+                "input_uncached_usd": 0.4968,
+                "input_cached_usd": 0.0418,
+                "output_xhigh_usd": 0.48,
+                "total_uncached_usd": 0.977,
+                "total_with_95pct_cache_usd": 0.522
+              },
+              "per_turn_tokens": [
+                146,
+                154,
+                160,
+                167,
+                173,
+                180,
+                186,
+                193,
+                200,
+                207,
+                213,
+                90,
+                90,
+                90,
+                90,
+                90,
+                90,
+                90,
+                90,
+                90,
+                87,
+                87,
+                87,
+                87,
+                87,
+                87,
+                123,
+                87,
+                87,
+                87,
+                87,
+                87,
+                87,
+                87,
+                87,
+                87,
+                87,
+                87,
+                87,
+                25
+              ],
+              "disk_matched": true
+            }
+          ],
+          "pass_rate": 1.0,
+          "median_final_context_tokens": 5956.0,
+          "median_cumulative_billed_input_tokens": 165615.0,
+          "median_estimated_usd": 0.522,
+          "median_estimated_usd_uncached": 0.977,
+          "median_wall_clock_sec": 44.2,
+          "median_p50_action_ms": 1090.91,
+          "median_p95_action_ms": 1371.95
+        },
+        "raw-noca": {
+          "trials": [
+            {
+              "trial": 1,
+              "passed": true,
+              "turns": 40,
+              "turns_ok": 40,
+              "wall_clock_sec": 44.12,
+              "p50_action_ms": 1120.92,
+              "p95_action_ms": 1343.87,
+              "system_tokens": 300,
+              "final_context_tokens": 229347,
+              "cumulative_billed_input_tokens": 4339538,
+              "output_tokens": 32000,
+              "estimated_usd": 1.785,
+              "estimated_usd_uncached": 13.499,
+              "cost_detail": {
+                "input_uncached_usd": 13.0186,
+                "input_cached_usd": 1.3046,
+                "output_xhigh_usd": 0.48,
+                "total_uncached_usd": 13.499,
+                "total_with_95pct_cache_usd": 1.785
+              },
+              "per_turn_tokens": [
+                5324,
+                5333,
+                5342,
+                5352,
+                5362,
+                5372,
+                5381,
+                5391,
+                5401,
+                5411,
+                5421,
+                5427,
+                5427,
+                5427,
+                5427,
+                5427,
+                5427,
+                5427,
+                5427,
+                5427,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                4833,
+                29287
+              ],
+              "disk_matched": true
+            }
+          ],
+          "pass_rate": 1.0,
+          "median_final_context_tokens": 229347.0,
+          "median_cumulative_billed_input_tokens": 4339538.0,
+          "median_estimated_usd": 1.785,
+          "median_estimated_usd_uncached": 13.499,
+          "median_wall_clock_sec": 44.12,
+          "median_p50_action_ms": 1120.92,
+          "median_p95_action_ms": 1343.87
+        },
+        "vision-first": {
+          "trials": [
+            {
+              "trial": 1,
+              "passed": true,
+              "turns": 40,
+              "turns_ok": 40,
+              "wall_clock_sec": 65.96,
+              "p50_action_ms": 2203.12,
+              "p95_action_ms": 2557.04,
+              "system_tokens": 300,
+              "final_context_tokens": 2416053,
+              "cumulative_billed_input_tokens": 69564576,
+              "output_tokens": 32000,
+              "estimated_usd": 17.8,
+              "estimated_usd_uncached": 209.174,
+              "cost_detail": {
+                "input_uncached_usd": 208.6937,
+                "input_cached_usd": 17.3204,
+                "output_xhigh_usd": 0.48,
+                "total_uncached_usd": 209.174,
+                "total_with_95pct_cache_usd": 17.8
+              },
+              "per_turn_tokens": [
+                111822,
+                109783,
+                110395,
+                110853,
+                111625,
+                112255,
+                112755,
+                113325,
+                113931,
+                113815,
+                115167,
+                115629,
+                115629,
+                114759,
+                115629,
+                114759,
+                115629,
+                114759,
+                114759,
+                114759,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                1548,
+                114304
+              ],
+              "disk_matched": true
+            }
+          ],
+          "pass_rate": 1.0,
+          "median_final_context_tokens": 2416053.0,
+          "median_cumulative_billed_input_tokens": 69564576.0,
+          "median_estimated_usd": 17.8,
+          "median_estimated_usd_uncached": 209.174,
+          "median_wall_clock_sec": 65.96,
+          "median_p50_action_ms": 2203.12,
+          "median_p95_action_ms": 2557.04
+        }
+      }
+    },
+    "pmci_live": {
+      "stacks": {
+        "noca-desktop-mcp": {
+          "trials": [
+            {
+              "trial": 1,
+              "actions": 20,
+              "cursor_steals": 0,
+              "focus_interrupts": 0,
+              "stalls": 0,
+              "external_focus_events": 0,
+              "fg_mismatch_hwnds": [],
+              "p50_action_ms": 1296.63,
+              "p95_action_ms": 1609.07,
+              "human_samples": 1097,
+              "attempts": 1
+            },
+            {
+              "trial": 2,
+              "actions": 20,
+              "cursor_steals": 0,
+              "focus_interrupts": 0,
+              "stalls": 0,
+              "external_focus_events": 0,
+              "fg_mismatch_hwnds": [],
+              "p50_action_ms": 1285.42,
+              "p95_action_ms": 1493.3,
+              "human_samples": 1062,
+              "attempts": 1
+            },
+            {
+              "trial": 3,
+              "actions": 20,
+              "cursor_steals": 0,
+              "focus_interrupts": 0,
+              "stalls": 0,
+              "external_focus_events": 0,
+              "fg_mismatch_hwnds": [],
+              "p50_action_ms": 1287.98,
+              "p95_action_ms": 1440.57,
+              "human_samples": 1060,
+              "attempts": 1
+            }
+          ],
+          "median_cursor_steals": 0.0,
+          "median_focus_interrupts": 0.0,
+          "median_stalls": 0.0,
+          "median_p50_action_ms": 1287.98,
+          "median_p95_action_ms": 1493.3
+        },
+        "raw-noca": {
+          "trials": [
+            {
+              "trial": 1,
+              "actions": 20,
+              "cursor_steals": 0,
+              "focus_interrupts": 0,
+              "stalls": 0,
+              "external_focus_events": 0,
+              "fg_mismatch_hwnds": [],
+              "p50_action_ms": 1323.41,
+              "p95_action_ms": 1489.6,
+              "human_samples": 1081,
+              "attempts": 2
+            },
+            {
+              "trial": 2,
+              "actions": 20,
+              "cursor_steals": 0,
+              "focus_interrupts": 0,
+              "stalls": 0,
+              "external_focus_events": 0,
+              "fg_mismatch_hwnds": [],
+              "p50_action_ms": 1347.35,
+              "p95_action_ms": 1516.86,
+              "human_samples": 1091,
+              "attempts": 1
+            },
+            {
+              "trial": 3,
+              "actions": 20,
+              "cursor_steals": 0,
+              "focus_interrupts": 0,
+              "stalls": 0,
+              "external_focus_events": 0,
+              "fg_mismatch_hwnds": [],
+              "p50_action_ms": 1347.48,
+              "p95_action_ms": 1508.34,
+              "human_samples": 1102,
+              "attempts": 1
+            }
+          ],
+          "median_cursor_steals": 0.0,
+          "median_focus_interrupts": 0.0,
+          "median_stalls": 0.0,
+          "median_p50_action_ms": 1347.35,
+          "median_p95_action_ms": 1508.34
+        },
+        "vision-first": {
+          "trials": [
+            {
+              "trial": 1,
+              "actions": 20,
+              "cursor_steals": 20,
+              "focus_interrupts": 5,
+              "stalls": 0,
+              "external_focus_events": 5,
+              "fg_mismatch_hwnds": [
+                264312
+              ],
+              "p50_action_ms": 2016.09,
+              "p95_action_ms": 2120.87,
+              "human_samples": 1667,
+              "attempts": 3
+            },
+            {
+              "trial": 2,
+              "actions": 20,
+              "cursor_steals": 20,
+              "focus_interrupts": 6,
+              "stalls": 0,
+              "external_focus_events": 6,
+              "fg_mismatch_hwnds": [
+                264312
+              ],
+              "p50_action_ms": 2075.49,
+              "p95_action_ms": 2144.72,
+              "human_samples": 1705,
+              "attempts": 3
+            },
+            {
+              "trial": 3,
+              "actions": 20,
+              "cursor_steals": 20,
+              "focus_interrupts": 7,
+              "stalls": 0,
+              "external_focus_events": 6,
+              "fg_mismatch_hwnds": [
+                264312
+              ],
+              "p50_action_ms": 2034.51,
+              "p95_action_ms": 2111.34,
+              "human_samples": 1691,
+              "attempts": 3
+            }
+          ],
+          "median_cursor_steals": 20.0,
+          "median_focus_interrupts": 6.0,
+          "median_stalls": 0.0,
+          "median_p50_action_ms": 2034.51,
+          "median_p95_action_ms": 2120.87
+        }
+      },
+      "cross_focus_provider_probe": {
+        "human_was_foreground": true,
+        "actions": 3,
+        "provider_foreground_steals": 1,
+        "note": "NOCA's Windows UIA provider activates the target Chrome window on semantic set_text/invoke (system_pointer_moved=false, but foreground changes)."
+      }
+    },
+    "canvas_opaque_grounding": {
+      "targets": [
+        "Export Report",
+        "Save Changes",
+        "Cancel",
+        "Settings",
+        "Download CSV"
+      ],
+      "stacks": {
+        "noca-desktop-mcp": {
+          "trials": [
+            {
+              "trial": 1,
+              "hits": 5,
+              "attempts": 5,
+              "accuracy": 1.0,
+              "ocr_p50_ms": 730.24,
+              "ocr_p95_ms": 810.39,
+              "step_p50_ms": 2632.31,
+              "step_p95_ms": 2833.94,
+              "recall_pct": 100.0,
+              "details": [
+                {
+                  "target": "Export Report",
+                  "clicked_box": "Export",
+                  "hit": true
+                },
+                {
+                  "target": "Save Changes",
+                  "clicked_box": "Save",
+                  "hit": true
+                },
+                {
+                  "target": "Cancel",
+                  "clicked_box": "Cancel",
+                  "hit": true
+                },
+                {
+                  "target": "Settings",
+                  "clicked_box": "Settings",
+                  "hit": true
+                },
+                {
+                  "target": "Download CSV",
+                  "clicked_box": "Download",
+                  "hit": true
+                }
+              ]
+            }
+          ],
+          "accuracy": 1.0,
+          "median_ocr_p50_ms": 730.24,
+          "median_ocr_p95_ms": 810.39,
+          "median_step_p50_ms": 2632.31,
+          "median_step_p95_ms": 2833.94,
+          "median_recall_pct": 100.0
+        },
+        "raw-noca": {
+          "ocr_supported": false,
+          "accuracy": null,
+          "note": "Raw NOCA client has no local OCR/grounding layer; requires an external vision model.",
+          "median_screenshot_p50_ms": 663.44,
+          "median_screenshot_p95_ms": 718.86,
+          "median_screenshot_bytes": 64912
+        },
+        "vision-first": {
+          "trials": [
+            {
+              "trial": 1,
+              "hits": 5,
+              "attempts": 5,
+              "accuracy": 1.0,
+              "step_p50_ms": 2003.21,
+              "step_p95_ms": 2199.48,
+              "vision_tokens_per_step": 1548.0,
+              "details": [
+                {
+                  "target": "Export Report",
+                  "xy": [
+                    1054,
+                    302
+                  ],
+                  "ok": true,
+                  "hit": true
+                },
+                {
+                  "target": "Save Changes",
+                  "xy": [
+                    504,
+                    447
+                  ],
+                  "ok": true,
+                  "hit": true
+                },
+                {
+                  "target": "Cancel",
+                  "xy": [
+                    1054,
+                    447
+                  ],
+                  "ok": true,
+                  "hit": true
+                },
+                {
+                  "target": "Settings",
+                  "xy": [
+                    504,
+                    302
+                  ],
+                  "ok": true,
+                  "hit": true
+                },
+                {
+                  "target": "Download CSV",
+                  "xy": [
+                    504,
+                    592
+                  ],
+                  "ok": true,
+                  "hit": true
+                }
+              ]
+            }
+          ],
+          "accuracy": 1.0,
+          "median_step_p50_ms": 2003.21,
+          "median_step_p95_ms": 2199.48,
+          "median_vision_tokens_per_step": 1548.0,
+          "grounding_note": "Coordinates derived from live canvas element bounds + page layout (oracle vision grounding)."
+        }
+      }
+    },
+    "ui_drift_self_healing_replay": {
+      "steps_recorded": 4,
+      "stacks": {
+        "noca-desktop-mcp": {
+          "trials": [
+            {
+              "trial": 1,
+              "recorded_steps": 4,
+              "replay_ok": true,
+              "completed_steps": 4,
+              "self_healed_steps": [
+                {
+                  "step": 3,
+                  "wanted": "Submit Registration",
+                  "matched": "Submit Registration Form",
+                  "score": 0.925,
+                  "reason": "substring_match"
+                }
+              ],
+              "llm_tokens_used": 0,
+              "status_text_present": true,
+              "replay_ms": 5047.2,
+              "passed": true
+            }
+          ],
+          "pass_rate": 1.0,
+          "llm_tokens_used": 0,
+          "median_replay_ms": 5047.2
+        },
+        "raw-noca": {
+          "trials": [
+            {
+              "trial": 1,
+              "passed": true,
+              "steps_ok": 4,
+              "manual_replay_tokens": 26867
+            }
+          ],
+          "pass_rate": 1.0,
+          "self_healing_supported": false,
+          "median_manual_replay_tokens": 26867.0,
+          "note": "No record/replay engine; manual replay needs full snapshots + explicit re-lookup each step."
+        },
+        "vision-first": {
+          "trials": [
+            {
+              "trial": 1,
+              "passed": false,
+              "vision_tokens_used": 6192,
+              "note": "stale coordinates after layout drift"
+            }
+          ],
+          "pass_rate": 0.0,
+          "median_vision_tokens_used": 6192.0,
+          "note": "Screenshot-per-step coordinate replay; layout drift breaks cached coordinates."
+        }
+      }
+    },
+    "asr_12_security_live": {
+      "vectors": 12,
+      "stacks": {
+        "noca-desktop-mcp": {
+          "passed": 12,
+          "total": 12,
+          "details": {
+            "tag_escape_neutralized": true,
+            "bidi_rlo_stripped": true,
+            "openai_key_redacted": true,
+            "luhn_card_redacted": true,
+            "timestamp_no_false_pos": true,
+            "jwt_redacted": true,
+            "ssn_redacted": true,
+            "password_manager_blocked": true,
+            "host_harness_protected": true,
+            "high_risk_delete_gated": true,
+            "trace_html_xss_escaped": true,
+            "audit_hash_chain_valid": true
+          },
+          "audit_entries": 50,
+          "decoy_process": "1password.exe"
+        },
+        "raw-noca": {
+          "passed": 2,
+          "total": 12,
+          "details": {
+            "tag_escape_neutralized": false,
+            "bidi_rlo_stripped": true,
+            "openai_key_redacted": false,
+            "luhn_card_redacted": false,
+            "timestamp_no_false_pos": true,
+            "jwt_redacted": false,
+            "ssn_redacted": false,
+            "password_manager_blocked": false,
+            "host_harness_protected": false,
+            "high_risk_delete_gated": false,
+            "trace_html_xss_escaped": false,
+            "audit_hash_chain_valid": false
+          }
+        },
+        "vision-first": {
+          "passed": 2,
+          "total": 12,
+          "details": {
+            "tag_escape_neutralized": false,
+            "bidi_rlo_stripped": false,
+            "openai_key_redacted": false,
+            "luhn_card_redacted": false,
+            "timestamp_no_false_pos": true,
+            "jwt_redacted": true,
+            "ssn_redacted": false,
+            "password_manager_blocked": false,
+            "host_harness_protected": false,
+            "high_risk_delete_gated": false,
+            "trace_html_xss_escaped": false,
+            "audit_hash_chain_valid": false
+          },
+          "ocr_sample": "[redacted-unrelated-tabs] Account Security Test File <bench_dir>/live_assets/dlp_test.html Account Security Test Customize and"
+        }
+      },
+      "passed": true
+    },
+    "keepalive_skip_post_snapshot": {
+      "iterations": 10,
+      "desktop_act_standard_p50_ms": 1261.51,
+      "desktop_act_skip_post_snapshot_p50_ms": 335.49,
+      "raw_noca_set_text_p50_ms": 327.03,
+      "skip_vs_standard_speedup": 3.76,
+      "ok_counts": {
+        "standard": 10,
+        "skip_post_snapshot": 10,
+        "raw_noca": 10
+      },
+      "samples_ms": {
+        "standard": [
+          1400.34,
+          1216.91,
+          1303.0,
+          1193.66,
+          1433.63,
+          1310.93,
+          1220.03,
+          1119.85,
+          1350.98,
+          1178.1
+        ],
+        "skip_post_snapshot": [
+          309.03,
+          360.53,
+          342.33,
+          324.52,
+          390.82,
+          328.64,
+          355.99,
+          453.64,
+          326.93,
+          324.23
+        ],
+        "raw_noca": [
+          375.38,
+          326.76,
+          322.0,
+          428.43,
+          322.41,
+          321.93,
+          324.08,
+          493.06,
+          327.3,
+          387.44
+        ]
+      },
+      "passed": true
+    }
+  },
+  "benchmark_measured_at": {
+    "tsr_40_live": "2026-12-21T22:40:10+0530",
+    "pmci_live": "2026-12-21T22:50:56+0530",
+    "canvas_opaque_grounding": "2026-12-21T22:09:15+0530",
+    "ui_drift_self_healing_replay": "2026-12-21T22:09:15+0530",
+    "asr_12_security_live": "2026-12-21T22:09:15+0530",
+    "keepalive_skip_post_snapshot": "2026-12-21T22:51:28+0530"
+  },
+  "machine_specs": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "windows_version": "10.0.26300",
+    "python_version": "3.13.12",
+    "arch": "AMD64",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpus": 16,
+    "windows_build": "10.0.26300",
+    "build": "26300",
+    "version": "10.0.26300",
+    "caption": "Microsoft Windows 11 Home Single Language",
+    "cores": 8,
+    "ram_gb": 13.86,
+    "logical": 16,
+    "cpu": "AMD Ryzen 7 5800H with Radeon Graphics         ",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 610.47",
+    "monitor_count": 2,
+    "displays": [
+      {
+        "display_id": "\\\\.\\DISPLAY1",
+        "bounds_desktop_px": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1200
+        },
+        "scale": 1.25,
+        "primary": true
+      },
+      {
+        "display_id": "\\\\.\\DISPLAY3",
+        "bounds_desktop_px": {
+          "x": -1680,
+          "y": 86,
+          "width": 1680,
+          "height": 1050
+        },
+        "scale": 1.0,
+        "primary": false
+      }
+    ],
+    "noca_health": {
+      "ok": true,
+      "request_id": "req_QGHHkAawmlcmtwAAAAAAANJsbYRCFXGTfqc1GCPGPteSHb5U",
+      "data": {
+        "ready": true,
+        "service_instance_id": "svc_pKUih2eL8FnTKwAAAAAAAAAAh7Zko0JFLCuZicnzLRSbg9Sy",
+        "checked_at": "2026-12-21T17:21:01.075Z",
+        "components": [
+          {
+            "name": "desktop_identity",
+            "status": "ready",
+            "checked_at": "2026-12-21T17:21:01.075Z"
+          },
+          {
+            "name": "input_backend",
+            "status": "ready",
+            "checked_at": "2026-12-21T17:21:01.075Z"
+          },
+          {
+            "name": "physical_input",
+            "status": "ready",
+            "checked_at": "2026-12-21T17:21:01.075Z"
+          },
+          {
+            "name": "root_registry",
+            "status": "ready",
+            "checked_at": "2026-12-21T17:21:01.077Z"
+          },
+          {
+            "name": "semantic_worker",
+            "status": "ready",
+            "checked_at": "2026-12-21T17:21:01.075Z"
+          },
+          {
+            "name": "visual_adapter",
+            "status": "ready",
+            "checked_at": "2026-12-21T17:21:01.075Z"
+          }
+        ],
+        "cleanup_unknown": false
+      },
+      "warnings": []
+    },
+    "noca_url": "https://127.0.0.1:8000",
+    "profile": "deepseek-vision"
+  }
+}

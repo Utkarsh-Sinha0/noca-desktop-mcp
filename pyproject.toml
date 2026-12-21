@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "noca-desktop-mcp"
+version = "1.0.0"
+description = "Source-available, local-first, cross-OS MCP server for NVIDIA Open Computer Agent (NOCA) unifying Desktop, Browser CDP, and Terminal control with DLP, approvals, and audit logging"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "Utkarsh Sinha" }]
+keywords = [
+  "mcp",
+  "mcp-server",
+  "model-context-protocol",
+  "computer-use",
+  "computer-use-agent",
+  "cua",
+  "desktop-automation",
+  "gui-agent",
+  "nvidia",
+  "noca",
+  "windows-uia",
+  "accessibility",
+  "browser-automation",
+  "cdp",
+  "local-first",
+  "ai-agents",
+  "claude-code",
+  "opencode",
+  "cursor",
+  "deepseek",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: Other/Proprietary License",
+  "Operating System :: OS Independent",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Software Development :: Testing",
+  "Topic :: System :: Systems Administration",
+]
+dependencies = []
+
+[project.optional-dependencies]
+vision = ["Pillow>=10.0.0"]
+dev = ["pytest>=8.0.0", "Pillow>=10.0.0"]
+
+[project.scripts]
+noca-desktop-mcp = "noca_desktop_mcp.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

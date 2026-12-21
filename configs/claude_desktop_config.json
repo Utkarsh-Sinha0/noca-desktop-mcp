@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "noca-desktop": {
+      "command": "noca-desktop-mcp",
+      "args": ["serve", "--profile", "claude-frontier"],
+      "env": {
+        "NOCA_SERVICE_TOKEN": "REPLACE_WITH_NOCA_TOKEN"
+      }
+    }
+  }
+}

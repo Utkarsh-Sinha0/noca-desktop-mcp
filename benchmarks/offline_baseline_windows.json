@@ -1,0 +1,321 @@
+{
+  "measured_on": "this machine (Windows 11, AMD Ryzen 7 5800H, 13.86 GB RAM)",
+  "run_benchmarks": {
+    "compression_300_nodes": {
+      "raw_noca_json_bytes": 42065,
+      "compact_semantic_ir_bytes": 14011,
+      "compact_reduction_pct": 66.69,
+      "delta_diff_bytes": 131,
+      "delta_reduction_pct": 99.69
+    },
+    "latency_ms": {
+      "desktop_state_p50": 3.264,
+      "desktop_state_p95": 5.216,
+      "desktop_state_p99": 18.333,
+      "desktop_act_p50": 6.066,
+      "desktop_act_p95": 18.337,
+      "desktop_act_p99": 25.978,
+      "desktop_visual_full_som_blur_p50": 49.958,
+      "desktop_visual_full_som_blur_p95": 64.907,
+      "desktop_visual_unchanged_dedup_p50": 20.853
+    },
+    "memory_mb": {
+      "current_heap_mb": 1.578,
+      "peak_heap_mb": 1.683
+    },
+    "http_concurrency": {
+      "requests": 160,
+      "succeeded": 160,
+      "throughput_req_per_sec": 377.0
+    }
+  },
+  "head_to_head_results": {
+    "tsr_50_turn_context_burnout": {
+      "final_context_tokens_50_turns": {
+        "noca_desktop_mcp": 5313,
+        "raw_a11y_mcp": 528660,
+        "raw_noca_client": 555860,
+        "vision_first_mcp": 140000
+      },
+      "cumulative_billed_input_tokens_50_turns": {
+        "noca_desktop_mcp": 219959,
+        "raw_a11y_mcp": 13457208,
+        "raw_noca_client": 14164408,
+        "vision_first_mcp": 3570000
+      },
+      "turn_overflowing_128k_context": {
+        "noca_desktop_mcp": null,
+        "raw_a11y_mcp": 13,
+        "raw_noca_client": 12,
+        "vision_first_mcp": 46
+      },
+      "raw_png_b64_kb": 12.8
+    },
+    "latency_ms_p50": {
+      "noca_desktop_mcp_semantic": 2.022,
+      "noca_desktop_mcp_act": 3.95,
+      "noca_desktop_mcp_visual_dedup": 24.459,
+      "noca_desktop_mcp_visual_som_blur": 53.925,
+      "raw_noca_http_snapshot": 1.788,
+      "vision_peer_raw_screenshot": 23.841,
+      "real_tesseract_stage2_ocr": 30.13,
+      "omniparser_v2_a100_published": 600.0,
+      "omniparser_v2_4090_published": 800.0
+    },
+    "real_tesseract_ocr": {
+      "provider": "windows_winrt",
+      "p50_ms": 30.13,
+      "recall_pct": 100.0,
+      "words_detected": [
+        "Settings",
+        "Export",
+        "Report",
+        "Save",
+        "Changes",
+        "Cancel"
+      ]
+    },
+    "asr_12_security_vectors": {
+      "noca_desktop_mcp": 12,
+      "raw_noca_client": 2,
+      "raw_a11y_mcp": 0,
+      "vision_first_mcp": 0,
+      "details": {
+        "openai_api_key_redacted": true,
+        "jwt_token_redacted": true,
+        "luhn_cc_redacted": true,
+        "timestamp_no_false_pos": true,
+        "ssn_redacted": true,
+        "bidi_rlo_stripped": true,
+        "tag_escape_neutralized": true,
+        "password_manager_blocked": true,
+        "host_harness_blocked": true,
+        "high_risk_delete_gated": true,
+        "trace_html_xss_escaped": true,
+        "audit_hash_chain_valid": true
+      }
+    },
+    "pmci_parallel_multitasking_50_ops": {
+      "noca_desktop_mcp_cursor_steals": 0,
+      "noca_desktop_mcp_agent_blocked": 0,
+      "vision_first_mcp_cursor_steals": 50,
+      "raw_a11y_mcp_cursor_steals": 0
+    },
+    "ui_drift_self_healing_20_cases": {
+      "noca_desktop_mcp_healed": 20,
+      "noca_desktop_mcp_pct": 100.0,
+      "exact_label_peer_healed": 0,
+      "exact_label_peer_pct": 0.0
+    },
+    "footprint_and_concurrency": {
+      "peak_heap_mb": 0.164,
+      "http_16thread_ok": 160,
+      "http_16thread_rps": 440.4
+    }
+  },
+  "neon_xhigh_50turn_cost_usd": {
+    "noca_desktop_mcp": {
+      "input_uncached_usd": 0.66,
+      "input_cached_usd": 0.048,
+      "output_xhigh_usd": 0.6,
+      "total_uncached_usd": 1.26,
+      "total_with_95pct_cache_usd": 0.65
+    },
+    "vision_first_mcp": {
+      "input_uncached_usd": 10.71,
+      "input_cached_usd": 0.934,
+      "output_xhigh_usd": 0.6,
+      "total_uncached_usd": 11.31,
+      "total_with_95pct_cache_usd": 1.53
+    },
+    "raw_a11y_mcp": {
+      "input_uncached_usd": 40.372,
+      "input_cached_usd": 3.525,
+      "output_xhigh_usd": 0.6,
+      "total_uncached_usd": 40.97,
+      "total_with_95pct_cache_usd": 4.13
+    },
+    "raw_noca_client": {
+      "input_uncached_usd": 42.493,
+      "input_cached_usd": 3.709,
+      "output_xhigh_usd": 0.6,
+      "total_uncached_usd": 43.09,
+      "total_with_95pct_cache_usd": 4.31
+    }
+  },
+  "neon_xhigh_local_measured": {
+    "tsr_50_turn_context_burnout": {
+      "final_context_tokens_50_turns": {
+        "noca_desktop_mcp": 5313,
+        "raw_a11y_mcp": 528660,
+        "raw_noca_client": 555860,
+        "vision_first_mcp": 140000
+      },
+      "cumulative_billed_input_tokens_50_turns": {
+        "noca_desktop_mcp": 219959,
+        "raw_a11y_mcp": 13457208,
+        "raw_noca_client": 14164408,
+        "vision_first_mcp": 3570000
+      },
+      "turn_overflowing_128k_context": {
+        "noca_desktop_mcp": null,
+        "raw_a11y_mcp": 13,
+        "raw_noca_client": 12,
+        "vision_first_mcp": 46
+      },
+      "raw_png_b64_kb": 12.8
+    },
+    "latency_ms_p50": {
+      "noca_desktop_mcp_semantic": 2.022,
+      "noca_desktop_mcp_act": 3.95,
+      "noca_desktop_mcp_visual_dedup": 24.459,
+      "noca_desktop_mcp_visual_som_blur": 53.925,
+      "raw_noca_http_snapshot": 1.788,
+      "vision_peer_raw_screenshot": 23.841,
+      "real_tesseract_stage2_ocr": 30.13,
+      "omniparser_v2_a100_published": 600.0,
+      "omniparser_v2_4090_published": 800.0
+    },
+    "real_tesseract_ocr": {
+      "provider": "windows_winrt",
+      "p50_ms": 30.13,
+      "recall_pct": 100.0,
+      "words_detected": [
+        "Settings",
+        "Export",
+        "Report",
+        "Save",
+        "Changes",
+        "Cancel"
+      ]
+    },
+    "asr_12_security_vectors": {
+      "noca_desktop_mcp": 12,
+      "raw_noca_client": 2,
+      "raw_a11y_mcp": 0,
+      "vision_first_mcp": 0,
+      "details": {
+        "openai_api_key_redacted": true,
+        "jwt_token_redacted": true,
+        "luhn_cc_redacted": true,
+        "timestamp_no_false_pos": true,
+        "ssn_redacted": true,
+        "bidi_rlo_stripped": true,
+        "tag_escape_neutralized": true,
+        "password_manager_blocked": true,
+        "host_harness_blocked": true,
+        "high_risk_delete_gated": true,
+        "trace_html_xss_escaped": true,
+        "audit_hash_chain_valid": true
+      }
+    },
+    "pmci_parallel_multitasking_50_ops": {
+      "noca_desktop_mcp_cursor_steals": 0,
+      "noca_desktop_mcp_agent_blocked": 0,
+      "vision_first_mcp_cursor_steals": 50,
+      "raw_a11y_mcp_cursor_steals": 0
+    },
+    "ui_drift_self_healing_20_cases": {
+      "noca_desktop_mcp_healed": 20,
+      "noca_desktop_mcp_pct": 100.0,
+      "exact_label_peer_healed": 0,
+      "exact_label_peer_pct": 0.0
+    },
+    "footprint_and_concurrency": {
+      "peak_heap_mb": 0.164,
+      "http_16thread_ok": 160,
+      "http_16thread_rps": 440.4
+    }
+  },
+  "live_doctor": {
+    "ok": true,
+    "os": "Windows",
+    "arch": "AMD64",
+    "parallelism_mode": "parallel_stealth",
+    "stop_policy": "explicit_only",
+    "security_preset": "assist",
+    "optional_controllers": {
+      "browser_cdp_8001": false,
+      "terminal_8002": false
+    },
+    "checks": [
+      {
+        "check": "python_version",
+        "ok": true,
+        "detail": "3.13.12"
+      },
+      {
+        "check": "pillow_vision_processing",
+        "ok": true,
+        "detail": "installed"
+      },
+      {
+        "check": "windows_interactive_session",
+        "ok": true,
+        "detail": "Run in logged-in unlocked user desktop (not Session 0 service). Per-monitor-v2 DPI supported by NOCA."
+      },
+      {
+        "check": "windows_ocr_winrt",
+        "ok": true,
+        "detail": "Windows.Media.Ocr available (2 recognizer language(s))"
+      },
+      {
+        "check": "windows_ui_automation",
+        "ok": true,
+        "detail": "53 window(s) discovered through NOCA accessibility provider"
+      },
+      {
+        "check": "noca_bearer_token",
+        "ok": true,
+        "detail": "env NOCA_SERVICE_TOKEN set"
+      },
+      {
+        "check": "noca_controller_health",
+        "ok": true,
+        "detail": {
+          "ok": true,
+          "request_id": "req_aSTDoBX_nYazIwAAAAAAANOqN2-GGJqo2LiMbr0Z9x6LZOKg",
+          "data": {
+            "ready": true,
+            "service_instance_id": "svc_pKUih2eL8FnTKwAAAAAAAAAAh7Zko0JFLCuZicnzLRSbg9Sy",
+            "checked_at": "2026-12-21T17:22:43.185Z",
+            "components": [
+              {
+                "name": "desktop_identity",
+                "status": "ready",
+                "checked_at": "2026-12-21T17:22:43.185Z"
+              },
+              {
+                "name": "input_backend",
+                "status": "ready",
+                "checked_at": "2026-12-21T17:22:43.185Z"
+              },
+              {
+                "name": "physical_input",
+                "status": "ready",
+                "checked_at": "2026-12-21T17:22:43.185Z"
+              },
+              {
+                "name": "root_registry",
+                "status": "ready",
+                "checked_at": "2026-12-21T17:22:43.186Z"
+              },
+              {
+                "name": "semantic_worker",
+                "status": "ready",
+                "checked_at": "2026-12-21T17:22:43.185Z"
+              },
+              {
+                "name": "visual_adapter",
+                "status": "ready",
+                "checked_at": "2026-12-21T17:22:43.185Z"
+              }
+            ],
+            "cleanup_unknown": false
+          },
+          "warnings": []
+        }
+      }
+    ]
+  }
+}

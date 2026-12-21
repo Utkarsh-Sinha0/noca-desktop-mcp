@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "noca-desktop": {
+      "command": "noca-desktop-mcp",
+      "args": ["serve", "--profile", "ultra-lite"],
+      "env": {
+        "NOCA_SERVICE_TOKEN": "${env:NOCA_SERVICE_TOKEN}"
+      }
+    }
+  }
+}

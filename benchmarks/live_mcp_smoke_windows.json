@@ -1,0 +1,33 @@
+{
+  "note": "Measured via the attached noca-desktop MCP tools in the live OpenCode session (opencode.json), against the real Windows desktop + live NOCA controller.",
+  "rows": [
+    {
+      "call": "desktop_doctor({})",
+      "result": "ok=true; 7/7 checks: python_version 3.13.12, pillow installed, windows_interactive_session ok, windows_ocr_winrt \"Windows.Media.Ocr available (2 recognizer language(s))\", windows_ui_automation \"43 window(s) discovered through NOCA accessibility provider\", noca_bearer_token set, noca_controller_health ok=true ready=true"
+    },
+    {
+      "call": "desktop_state({})",
+      "result": "43 real windows listed with window_id, title, process_name, monitor, focused, blocked flags"
+    },
+    {
+      "call": "desktop_state({window_id: Notepad \"benign_demo.txt - Notepad\"})",
+      "result": "ok=true; 57 compact semantic IR nodes; is_diff=true (delta-diff after tab switch); box_id refs @e1..; redacted_secret_types=[]"
+    },
+    {
+      "call": "desktop_visual({window_id, mode:\"ocr\"})",
+      "result": "ok=true; provider=windows_winrt; 54 OCR boxes; min box_id=1000; warm latency 746 ms (first call 1122 ms incl. worker cold start); 337 boxes/1122 ms on an occluded Electron window earlier"
+    },
+    {
+      "call": "desktop_visual({window_id}) — SoM overlay",
+      "result": "ok=true; orig_size 1586x854 → sent_size 1280x689 (scale 0.8071); som_boxes_drawn=384; 172,951 image bytes; 764 ms"
+    },
+    {
+      "call": "desktop_visual({window_id}) — repeat unchanged frame",
+      "result": "ok=true; unchanged=true; bytes=0 (0 image bytes returned); image_hash identical; 731 ms"
+    },
+    {
+      "call": "desktop_act({window_id, target_name:\"Back\", target_role:\"Button\", action:\"press\"})",
+      "result": "ok=true; status=executed; dispatch_strategy=focusless_semantic; fuzzy_match={matched:\"Back\", score:1.0, reason:\"exact_normalized\"}; 3320 ms (fresh snapshot + invoke + post-action snapshot); UI diff shows Settings panel closed"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Local machine configs containing tokens / host-specific paths
+/opencode.json
+/noca-mcp.toml
+/HANDOVER_OPENCODE.md
+*.bak
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging & build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local traces & temporary WAL/state outputs
+noca-trace*.html
+commit_wal.jsonl
+.noca-mcp/
