@@ -5,7 +5,7 @@ Contributions, bug reports, OS compatibility fixes, and benchmark reproductions 
 ## Development Setup
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Utkarsh-Sinha0/noca-desktop-mcp
 cd noca-desktop-mcp
 python -m venv .venv
 # Windows: .venv\Scripts\activate  |  macOS/Linux: source .venv/bin/activate

@@ -54,6 +54,10 @@ dependencies = []
 vision = ["Pillow>=10.0.0"]
 dev = ["pytest>=8.0.0", "Pillow>=10.0.0"]
 
+[project.urls]
+Homepage = "https://github.com/Utkarsh-Sinha0/noca-desktop-mcp"
+Repository = "https://github.com/Utkarsh-Sinha0/noca-desktop-mcp"
+
 [project.scripts]
 noca-desktop-mcp = "noca_desktop_mcp.__main__:main"
 

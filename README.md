@@ -110,15 +110,15 @@ Read the full technical deep-dive in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.
 ### Install, Configure & Verify
 
 ```bash
-# 1. Clone and install (includes Pillow for SoM overlays & password blur; omit [vision] for 0-dep mode)
-git clone <this-repo-url>
-cd noca-desktop-mcp
-pip install -e ".[vision]"
+# 1. One-line install directly from GitHub (includes Pillow for SoM overlays & password blur)
+pip install "noca-desktop-mcp[vision] @ git+https://github.com/Utkarsh-Sinha0/noca-desktop-mcp"
 
 # 2. Auto-discover NOCA credentials, write config, and attach to installed AI harnesses
 noca-desktop-mcp setup --profile deepseek-vision --harness auto
 noca-desktop-mcp doctor
 ```
+
+*(For local development or zero-dependency semantic-only mode: `git clone https://github.com/Utkarsh-Sinha0/noca-desktop-mcp && cd noca-desktop-mcp && pip install -e .`)*
 
 1. **`setup`** discovers your local NOCA credentials and CA certificate, generates `noca-mcp.toml`, and attaches to installed AI harnesses automatically.
 2. **`doctor`** verifies Python, NOCA health, TLS, OCR backend, and security gates in one pass.
