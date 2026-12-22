@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="noca-desktop-mcp — Local-first, focusless MCP server for NVIDIA NOCA">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0D0A"/>
+      <stop offset="60%" stop-color="#0F140F"/>
+      <stop offset="100%" stop-color="#121A10"/>
+    </linearGradient>
+    <linearGradient id="nvBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#76B900"/>
+      <stop offset="70%" stop-color="#84CC16"/>
+      <stop offset="100%" stop-color="#4E7D00"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="10%" r="60%">
+      <stop offset="0%" stop-color="#76B900" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#76B900" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="8%" cy="105%" r="50%">
+      <stop offset="0%" stop-color="#76B900" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#76B900" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+  <rect width="1280" height="640" fill="url(#glow2)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#nvBar)"/>
+
+  <!-- Icon (from assets/icon.svg) -->
+  <g transform="translate(72,62) scale(0.1875)">
+    <rect width="512" height="512" rx="96" fill="#0B0D0B" stroke="#263026" stroke-width="8"/>
+    <path d="M128 384 V128 H164 L348 332 V246 L384 210 V384 H348 L164 180 V348 Z" fill="#FFFFFF"/>
+    <polygon points="174,312 296,214 256,282 336,204 218,302 254,244" fill="#FFFFFF"/>
+    <polygon points="282,190 384,128 384,224 348,258 348,182 308,206" fill="#76B900"/>
+  </g>
+
+  <!-- Title block -->
+  <text x="190" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="700" fill="#FFFFFF" letter-spacing="-1">noca-desktop-mcp</text>
+  <text x="192" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="500" fill="#9AA79A">v1.0.1 · Apache-2.0 · Python 3.11+ (0 core deps) · Windows · macOS · Linux</text>
+
+  <!-- Headline -->
+  <text x="72" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#F4F7F3">Focusless, local-first <tspan fill="#84CC16">MCP server</tspan> for NVIDIA NOCA</text>
+  <text x="72" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#AEBBAE">Desktop (:8000) · Browser CDP (:8001) · Terminal (:8002) behind one 1,453-token MCP server</text>
+
+  <!-- Stat cards -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="72" y="322" width="272" height="142" rx="14" fill="#121812" stroke="#263226" stroke-width="1.5"/>
+    <text x="94" y="386" font-size="42" font-weight="700" fill="#84CC16">5,956</text>
+    <text x="94" y="414" font-size="16" font-weight="600" fill="#D6DED5">TSR-40 final context tokens</text>
+    <text x="94" y="438" font-size="14" fill="#8B998B">vs 229K raw · 99.7% vs vision</text>
+
+    <rect x="360" y="322" width="272" height="142" rx="14" fill="#121812" stroke="#263226" stroke-width="1.5"/>
+    <text x="382" y="386" font-size="42" font-weight="700" fill="#84CC16">3.76×</text>
+    <text x="382" y="414" font-size="16" font-weight="600" fill="#D6DED5">Keep-Alive skip_post_snapshot</text>
+    <text x="382" y="438" font-size="14" fill="#8B998B">335.5 ms p50 vs 1,261.5 ms</text>
+
+    <rect x="648" y="322" width="272" height="142" rx="14" fill="#121812" stroke="#263226" stroke-width="1.5"/>
+    <text x="670" y="386" font-size="42" font-weight="700" fill="#84CC16">0 / 0</text>
+    <text x="670" y="414" font-size="16" font-weight="600" fill="#D6DED5">cursor steals / interrupts</text>
+    <text x="670" y="438" font-size="14" fill="#8B998B">PMCI median (vision: 20 / 6)</text>
+
+    <rect x="936" y="322" width="272" height="142" rx="14" fill="#121812" stroke="#263226" stroke-width="1.5"/>
+    <text x="958" y="386" font-size="42" font-weight="700" fill="#84CC16">12 / 12</text>
+    <text x="958" y="414" font-size="16" font-weight="600" fill="#D6DED5">live security checks blocked</text>
+    <text x="958" y="438" font-size="14" fill="#8B998B">DLP · blur · HMAC · audit chain</text>
+  </g>
+
+  <!-- Bottom row -->
+  <text x="72" y="546" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#84CC16">github.com/Utkarsh-Sinha0/noca-desktop-mcp</text>
+  <text x="1208" y="544" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" fill="#9AA79A">PyPI: noca-desktop-mcp · Official MCP Registry · 51/51 tests</text>
+  <text x="72" y="588" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#6E7C6E">Focusless semantic actions · local WinRT OCR · DLP redaction · HMAC approvals · SHA-256 audit log · 0-Docker</text>
+</svg>
