@@ -10,6 +10,8 @@
 
 ## What Is `noca-desktop-mcp`? (In 30 Seconds)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-utkarsh-sinha0-noca-desktop-mcp-84ad0d9e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-utkarsh-sinha0-noca-desktop-mcp-84ad0d9e)
+
 If you have ever tried letting an AI agent control your computer, you have probably hit at least one of these four walls:
 
 1. **It hijacks your mouse and keyboard** so you cannot keep working while the agent runs.
