@@ -3,7 +3,7 @@
   "name": "io.github.Utkarsh-Sinha0/noca-desktop-mcp",
   "title": "noca-desktop-mcp (NVIDIA NOCA MCP Server)",
   "description": "Local-first MCP server for NVIDIA NOCA: Desktop, Browser CDP, Terminal, DLP, approvals, audit",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "repository": {
     "url": "https://github.com/Utkarsh-Sinha0/noca-desktop-mcp",
     "source": "github"
@@ -12,7 +12,7 @@
     {
       "registryType": "pypi",
       "identifier": "noca-desktop-mcp",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "transport": {
         "type": "stdio"
       },
