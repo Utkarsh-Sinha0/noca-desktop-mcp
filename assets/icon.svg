@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="noca-desktop-mcp icon">
+  <rect width="512" height="512" rx="96" fill="#0B0D0B"/>
+  <!-- Crisp Flat Geometric N Monogram -->
+  <path d="M128 384 V128 H164 L348 332 V246 L384 210 V384 H348 L164 180 V348 Z" fill="#FFFFFF"/>
+  <!-- Diagonal Precision Bolt Cut -->
+  <polygon points="174,312 296,214 256,282 336,204 218,302 254,244" fill="#FFFFFF"/>
+  <!-- Single Sharp NVIDIA Green Up-Right Pointer Accent -->
+  <polygon points="282,190 384,128 384,224 348,258 348,182 308,206" fill="#76B900"/>
+</svg>
