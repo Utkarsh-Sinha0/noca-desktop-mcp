@@ -36,4 +36,4 @@ If you have a live local NVIDIA NOCA controller (`https://127.0.0.1:8000`), see 
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the repository's Source-Available & Commercial Dual License — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
+By contributing, you agree that your contributions will be licensed under the **Apache License 2.0** — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).

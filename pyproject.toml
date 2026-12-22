@@ -5,9 +5,9 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "noca-desktop-mcp"
 version = "1.0.1"
-description = "Source-available, local-first, cross-OS MCP server for NVIDIA Open Computer Agent (NOCA) unifying Desktop, Browser CDP, and Terminal control with DLP, approvals, and audit logging"
+description = "Open-source, local-first, cross-OS MCP server for NVIDIA Open Computer Agent (NOCA) unifying Desktop, Browser CDP, and Terminal control with DLP, approvals, and audit logging"
 readme = "README.md"
-license = { file = "LICENSE" }
+license = { text = "Apache-2.0" }
 requires-python = ">=3.11"
 authors = [{ name = "Utkarsh Sinha" }]
 keywords = [
@@ -35,7 +35,7 @@ keywords = [
 classifiers = [
   "Development Status :: 5 - Production/Stable",
   "Intended Audience :: Developers",
-  "License :: Other/Proprietary License",
+  "License :: OSI Approved :: Apache Software License",
   "Operating System :: OS Independent",
   "Operating System :: Microsoft :: Windows",
   "Operating System :: MacOS",

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Version 1.0.1</strong> · <a href="https://pypi.org/project/noca-desktop-mcp/"><strong>PyPI</strong></a> · <a href="https://registry.modelcontextprotocol.io"><strong>Official MCP Registry</strong></a> · <strong>Source-Available (Free ≤$10M · Commercial &gt;$10M)</strong> · <strong>Built for NVIDIA NOCA</strong> · <strong>Python 3.11+ (0 Core Deps)</strong> · <strong>Windows · macOS · Linux</strong> · <strong>51 / 51 Tests Passing</strong>
+  <strong>Version 1.0.1</strong> · <a href="https://pypi.org/project/noca-desktop-mcp/"><strong>PyPI</strong></a> · <a href="https://registry.modelcontextprotocol.io"><strong>Official MCP Registry</strong></a> · <strong>Apache-2.0 Open Source</strong> · <strong>Built for NVIDIA NOCA</strong> · <strong>Python 3.11+ (0 Core Deps)</strong> · <strong>Windows · macOS · Linux</strong> · <strong>51 / 51 Tests Passing</strong>
 </p>
 
 <!-- mcp-name: io.github.Utkarsh-Sinha0/noca-desktop-mcp -->
@@ -17,7 +17,7 @@ If you have ever tried letting an AI agent control your computer, you have proba
 3. **It is a security liability**—reading your passwords, API keys, or credit cards straight into the model prompt with no approval gate or audit trail.
 4. **It locks you into one OS, one cloud vendor, or one model** (closed macOS-only apps, cloud video streaming, or heavy Docker containers).
 
-**`noca-desktop-mcp` solves all four in one lightweight, source-available Python package—built on top of [NVIDIA Open Computer Agent (NOCA)](https://github.com/NVIDIA/NOCA).**
+**`noca-desktop-mcp` solves all four in one lightweight, open-source Python package—built on top of [NVIDIA Open Computer Agent (NOCA)](https://github.com/NVIDIA/NOCA).**
 
 It turns NVIDIA NOCA into a clean, plug-and-play **Model Context Protocol (MCP)** server that gives **any AI model** (local Ollama/vLLM, DeepSeek, Gemini, Claude, GPT) and **any AI harness** (OpenCode, Claude Code, Claude Desktop, Cursor, Windsurf, Zed, Cline, Roo, Codex) safe, unified control over:
 
@@ -240,10 +240,6 @@ python benchmarks/run_benchmarks.py
 python benchmarks/head_to_head_suite.py
 ```
 
-## License & Commercial Terms
+## License
 
-`noca-desktop-mcp` is released under the **NOCA Desktop MCP Source-Available & Commercial Dual License v1.0** (Copyright © 2026 **Utkarsh Sinha**, `@Utkarsh-Sinha0`) — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE):
-
-- **Free Use (≤ $10M USD):** Free for individuals, students, researchers, non-profits, and startups/companies whose overall corporation (including parent/affiliates) generates **$10,000,000 USD or less** in annual gross revenue / overall business gains.
-- **Mandatory Attribution (All Companies, Corporations & Startups):** Every corporation, company, or startup of any size using, deploying, or redistributing this software must retain `LICENSE`/`NOTICE` and visibly credit **Utkarsh Sinha (`@Utkarsh-Sinha0`)**.
-- **Commercial License Required (> $10M USD):** Any corporation, business, or corporate group exceeding **$10,000,000 USD** in overall annual gross revenue or business gains must obtain a commercial license from **Utkarsh Sinha** (`Utkarshrbofficial@gmail.com` / `@Utkarsh-Sinha0`) before use.
+`noca-desktop-mcp` is 100% open source under the **Apache License 2.0** (Copyright © 2026 **Utkarsh Sinha**, `@Utkarsh-Sinha0`) — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).

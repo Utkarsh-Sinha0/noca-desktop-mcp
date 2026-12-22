@@ -34,9 +34,9 @@
   <polygon points="1136,42 1160,42 1160,66" fill="#76B900" opacity="0.85"/>
 
   <!-- Ecosystem Pill -->
-  <rect x="48" y="30" width="468" height="28" rx="4" fill="#1D2618" stroke="#76B900" stroke-width="1"/>
+  <rect x="48" y="30" width="430" height="28" rx="4" fill="#1D2618" stroke="#76B900" stroke-width="1"/>
   <rect x="58" y="39" width="10" height="10" rx="2" fill="#76B900"/>
-  <text x="76" y="49" font-family="'DIN Next', 'NVIDIA Sans', 'Inter', 'Segoe UI', -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#B7E85A" letter-spacing="0.8">BUILT FOR NVIDIA NOCA · SOURCE-AVAILABLE (FREE ≤$10M) · v1.0.0</text>
+  <text x="76" y="49" font-family="'DIN Next', 'NVIDIA Sans', 'Inter', 'Segoe UI', -apple-system, Roboto, sans-serif" font-size="12" font-weight="700" fill="#B7E85A" letter-spacing="0.8">BUILT FOR NVIDIA NOCA · APACHE-2.0 OPEN SOURCE · v1.0.1</text>
 
   <!-- Main Title & Tagline -->
   <text x="48" y="106" font-family="'DIN Next', 'NVIDIA Sans', 'Inter', 'Segoe UI', -apple-system, Roboto, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF" letter-spacing="-0.8">noca-desktop-mcp</text>
